@@ -1,0 +1,66 @@
+{
+    "results": [
+        {
+            "gender": "male",
+            "name": {
+                "title": "Mr",
+                "first": "Rubén",
+                "last": "Mora"
+            },
+            "location": {
+                "street": {
+                    "number": 2360,
+                    "name": "Calle del Barquillo"
+                },
+                "city": "Lorca",
+                "state": "Melilla",
+                "country": "Spain",
+                "postcode": 42487,
+                "coordinates": {
+                    "latitude": "53.0719",
+                    "longitude": "-139.1342"
+                },
+                "timezone": {
+                    "offset": "-6:00",
+                    "description": "Central Time (US & Canada), Mexico City"
+                }
+            },
+            "email": "ruben.mora@example.com",
+            "login": {
+                "uuid": "e933c7d5-1c75-444c-9913-14be4143d527",
+                "username": "bigduck200",
+                "password": "monkeys",
+                "salt": "gWCxqsXg",
+                "md5": "3d043cd633c83ce9a2ceea7125e01534",
+                "sha1": "3a1b08302fb89cacbc0be168fae0f56ac6e4128d",
+                "sha256": "9f67d22ee4be3d9f592484c2973e24356967e21cac54fd8587918df8a6168479"
+            },
+            "dob": {
+                "date": "1960-02-27T07:47:41.885Z",
+                "age": 66
+            },
+            "registered": {
+                "date": "2016-06-23T01:40:59.437Z",
+                "age": 9
+            },
+            "phone": "921-228-314",
+            "cell": "618-154-824",
+            "id": {
+                "name": "DNI",
+                "value": "37753604-I"
+            },
+            "picture": {
+                "large": "https://randomuser.me/api/portraits/men/88.jpg",
+                "medium": "https://randomuser.me/api/portraits/med/men/88.jpg",
+                "thumbnail": "https://randomuser.me/api/portraits/thumb/men/88.jpg"
+            },
+            "nat": "ES"
+        }
+    ],
+    "info": {
+        "seed": "6dcc003b94bd511e",
+        "results": 1,
+        "page": 1,
+        "version": "1.4"
+    }
+}
